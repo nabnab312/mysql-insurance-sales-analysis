@@ -6,8 +6,8 @@ Latihan analisis data produksi asuransi menggunakan **MySQL**: agregasi GWP per 
 
 | File | Keterangan |
 |---|---|
-| `insert_ao.sql` | Membuat isi tabel `ao` |
-| `jawaban_soal_18-25.sql` | Query analisis level menengah–lanjut (CASE WHEN, window function, CTE, self-join) |
+| `ao.csv` | raw data `ao` |
+| `query data ao dealer.sql` | Query analisis level menengah–lanjut (CASE WHEN, window function, CTE, self-join) |
 
 ## Struktur tabel
 
